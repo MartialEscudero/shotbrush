@@ -72,11 +72,19 @@
     "language": "Language:",
     "credit": "By"
   },
+  "choice": {
+    "stop": "Stop counting my visits",
+    "resume": "Count my visits again",
+    "counted": "Your visits to this site are counted.",
+    "stopped": "Your visits to this site are not counted on this browser.",
+    "blocked": "Your browser blocks the storage of this choice, so it cannot be saved.",
+    "noScript": "JavaScript is off in your browser: your visits are not counted."
+  },
   "privacy": {
     "title": "Privacy policy - ShotBrush",
-    "description": "The ShotBrush extension collects no data, and this site has no cookies and no statistics. What is read and kept, explained simply.",
+    "description": "The ShotBrush extension collects no data. This site counts its visits without cookies. What is read, kept and sent, in plain words.",
     "heading": "Privacy policy",
-    "summary": "The ShotBrush extension collects no data: your screenshots stay in your browser. This site has no cookies and no statistics.",
+    "summary": "The ShotBrush extension collects no data: your screenshots stay in your browser. This site counts its visits, without cookies.",
     "sections": [
       {
         "title": "Who is responsible for your data",
@@ -106,15 +114,34 @@
         ]
       },
       {
-        "title": "This site",
+        "title": "The statistics of this site",
         "content": [
-          "This site sets no cookies and does not count its visits. If you choose a language in the menu, this choice is kept in your browser and is never sent.",
-          "The links from Panoplie to this site carry a fixed tag, which only says where the visit comes from. This site does not record it and removes it from the address."
+          "This site counts its visits with Umami, an open source tool installed on a server of the author. It sets no cookie and does not follow you from one site to another.",
+          "For each visit, Umami records:",
+          [
+            "The page viewed, its title, and the site you come from.",
+            "Your browser, your operating system, your type of device, your language and your screen size.",
+            "An approximate location: country, region and city."
+          ],
+          "Your IP address is used to estimate this location and to tell visits apart, and is not stored.",
+          "Purpose: to know how many people visit the site, where they come from and what they read. Legal basis: the legitimate interest of the author in measuring and improving the site (article 6.1.f of the GDPR).",
+          "These figures are kept for 25 months, then erased. They are not sold, shared, or combined with other data.",
+          "The links from Panoplie to this site carry a fixed tag, which only says where the visit comes from. It is removed from the address once the page has loaded.",
+          "You can object to this counting at any time, on this browser:"
+        ],
+        "analyticsChoice": true
+      },
+      {
+        "title": "What this site keeps in your browser",
+        "content": [
+          "Two choices are kept in your browser, only if you make them. They are never sent, and you can erase them with the data of the site in your browser:",
+          ["The language you pick in the language menu.", "Your refusal to be counted."]
         ]
       },
       {
         "title": "Who receives data",
         "content": [
+          "The statistics are stored in France, in Gravelines, by the host OVH.",
           "The site is hosted by GitHub Pages, in the United States. GitHub records the IP address of visitors to keep its service secure. This transfer is covered by the EU-US Data Privacy Framework, which GitHub has joined.",
           "If you write to us, your message and your address are only used to answer you. They are deleted three years after the last exchange at the latest."
         ],
@@ -129,6 +156,8 @@
         "title": "Your rights",
         "content": [
           "You can ask to access, correct or delete your data, to limit its use, or object to it. Write to us: you will get an answer within a month.",
+          "The statistics carry neither your name nor your IP address, so we may be unable to find your own visits among them.",
+          "No decision is made automatically from this data, and you can use the site without being counted.",
           "You can also file a complaint with the CNIL, the French authority, or with the authority of your country."
         ],
         "links": [

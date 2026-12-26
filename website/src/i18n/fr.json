@@ -72,11 +72,19 @@
     "language": "Langue :",
     "credit": "Par"
   },
+  "choice": {
+    "stop": "Ne plus compter mes visites",
+    "resume": "Compter à nouveau mes visites",
+    "counted": "Vos visites sur ce site sont comptées.",
+    "stopped": "Vos visites sur ce site ne sont pas comptées sur ce navigateur.",
+    "blocked": "Votre navigateur bloque l'enregistrement de ce choix : il ne peut pas être gardé.",
+    "noScript": "JavaScript est désactivé dans votre navigateur : vos visites ne sont pas comptées."
+  },
   "privacy": {
     "title": "Politique de confidentialité - ShotBrush",
-    "description": "L'extension ShotBrush ne collecte aucune donnée et ce site n'a ni cookie ni statistiques. Ce qui est lu et gardé, expliqué simplement.",
+    "description": "L'extension ShotBrush ne collecte aucune donnée. Ce site compte ses visites sans cookie. Ce qui est lu, gardé et envoyé, expliqué simplement.",
     "heading": "Politique de confidentialité",
-    "summary": "L'extension ShotBrush ne collecte aucune donnée : vos captures restent dans votre navigateur. Ce site n'a ni cookie ni statistiques.",
+    "summary": "L'extension ShotBrush ne collecte aucune donnée : vos captures restent dans votre navigateur. Ce site compte ses visites, sans cookie.",
     "sections": [
       {
         "title": "Le responsable de vos données",
@@ -106,15 +114,34 @@
         ]
       },
       {
-        "title": "Ce site",
+        "title": "Les statistiques de ce site",
         "content": [
-          "Ce site ne dépose aucun cookie et ne compte pas ses visites. Si vous choisissez une langue dans le menu, ce choix est gardé dans votre navigateur, et n'est jamais envoyé.",
-          "Les liens de Panoplie vers ce site portent une étiquette fixe, qui indique seulement d'où vient la visite. Ce site ne l'enregistre pas et la retire de l'adresse."
+          "Ce site compte ses visites avec Umami, un outil open source installé sur un serveur de l'auteur. Il ne dépose aucun cookie et ne vous suit pas d'un site à l'autre.",
+          "Pour chaque visite, Umami enregistre :",
+          [
+            "La page vue, son titre et le site d'où vous venez.",
+            "Votre navigateur, votre système, votre type d'appareil, votre langue et la taille de votre écran.",
+            "Une localisation approximative : pays, région et ville."
+          ],
+          "Votre adresse IP sert à estimer cette localisation et à distinguer les visites. Elle n'est pas enregistrée.",
+          "Finalité : savoir combien de personnes visitent le site, d'où elles viennent et ce qu'elles lisent. Base légale : l'intérêt légitime de l'auteur à mesurer la fréquentation du site et à l'améliorer (article 6.1.f du RGPD).",
+          "Ces chiffres sont gardés 25 mois, puis effacés. Ils ne sont ni vendus, ni partagés, ni croisés avec d'autres données.",
+          "Les liens de Panoplie vers ce site portent une étiquette fixe, qui indique seulement d'où vient la visite. Elle est retirée de l'adresse une fois la page chargée.",
+          "Vous pouvez vous opposer à ce comptage à tout moment, sur ce navigateur :"
+        ],
+        "analyticsChoice": true
+      },
+      {
+        "title": "Ce que ce site garde dans votre navigateur",
+        "content": [
+          "Deux choix sont gardés dans votre navigateur, seulement si vous les faites. Ils ne sont jamais envoyés, et vous pouvez les effacer avec les données du site dans votre navigateur :",
+          ["La langue choisie dans le menu des langues.", "Votre refus d'être compté."]
         ]
       },
       {
         "title": "Qui reçoit des données",
         "content": [
+          "Les statistiques sont stockées en France, à Gravelines, chez l'hébergeur OVH.",
           "Le site est hébergé par GitHub Pages, aux États-Unis. GitHub enregistre l'adresse IP des visiteurs pour assurer la sécurité de son service. Ce transfert est couvert par le cadre de protection des données UE-États-Unis, auquel GitHub adhère.",
           "Si vous nous écrivez, votre message et votre adresse servent seulement à vous répondre. Ils sont effacés au plus tard trois ans après le dernier échange."
         ],
@@ -129,6 +156,8 @@
         "title": "Vos droits",
         "content": [
           "Vous pouvez demander à accéder à vos données, à les corriger, à les effacer, à en limiter l'usage, ou vous y opposer. Écrivez-nous : vous aurez une réponse sous un mois.",
+          "Les statistiques ne contiennent ni votre nom ni votre adresse IP : il est donc possible que nous ne puissions pas y retrouver vos visites.",
+          "Aucune décision n'est prise automatiquement à partir de ces données, et vous pouvez utiliser le site sans être compté.",
           "Vous pouvez aussi déposer une réclamation auprès de la CNIL, ou de l'autorité de votre pays."
         ],
         "links": [

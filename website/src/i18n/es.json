@@ -72,11 +72,19 @@
     "language": "Idioma:",
     "credit": "Por"
   },
+  "choice": {
+    "stop": "No contar más mis visitas",
+    "resume": "Volver a contar mis visitas",
+    "counted": "Tus visitas a este sitio se cuentan.",
+    "stopped": "Tus visitas a este sitio no se cuentan en este navegador.",
+    "blocked": "Tu navegador bloquea el almacenamiento de esta elección, así que no se puede guardar.",
+    "noScript": "JavaScript está desactivado en tu navegador: tus visitas no se cuentan."
+  },
   "privacy": {
     "title": "Política de privacidad - ShotBrush",
-    "description": "La extensión ShotBrush no recopila ningún dato y este sitio no tiene cookies ni estadísticas. Qué se lee y qué se guarda, explicado con sencillez.",
+    "description": "La extensión ShotBrush no recopila ningún dato. Este sitio cuenta sus visitas sin cookies. Qué se lee, qué se guarda y qué se envía.",
     "heading": "Política de privacidad",
-    "summary": "La extensión ShotBrush no recopila ningún dato: tus capturas se quedan en tu navegador. Este sitio no tiene cookies ni estadísticas.",
+    "summary": "La extensión ShotBrush no recopila ningún dato: tus capturas se quedan en tu navegador. Este sitio cuenta sus visitas, sin cookies.",
     "sections": [
       {
         "title": "El responsable de tus datos",
@@ -106,15 +114,34 @@
         ]
       },
       {
-        "title": "Este sitio",
+        "title": "Las estadísticas de este sitio",
         "content": [
-          "Este sitio no usa cookies y no cuenta sus visitas. Si eliges un idioma en el menú, esa elección se guarda en tu navegador y nunca se envía.",
-          "Los enlaces de Panoplie a este sitio llevan una etiqueta fija, que solo indica de dónde viene la visita. Este sitio no la registra y la quita de la dirección."
+          "Este sitio cuenta sus visitas con Umami, una herramienta de código abierto instalada en un servidor del autor. No usa cookies y no te sigue de un sitio a otro.",
+          "En cada visita, Umami registra:",
+          [
+            "La página vista, su título y el sitio del que vienes.",
+            "Tu navegador, tu sistema operativo, tu tipo de dispositivo, tu idioma y el tamaño de tu pantalla.",
+            "Una ubicación aproximada: país, región y ciudad."
+          ],
+          "Tu dirección IP sirve para estimar esta ubicación y distinguir las visitas. No se guarda.",
+          "Finalidad: saber cuántas personas visitan el sitio, de dónde vienen y qué leen. Base jurídica: el interés legítimo del autor en medir la audiencia del sitio y mejorarlo (artículo 6.1.f del RGPD).",
+          "Estas cifras se conservan 25 meses y luego se borran. No se venden, no se comparten y no se cruzan con otros datos.",
+          "Los enlaces de Panoplie a este sitio llevan una etiqueta fija, que solo indica de dónde viene la visita. Se quita de la dirección cuando la página ha cargado.",
+          "Puedes oponerte a este recuento en cualquier momento, en este navegador:"
+        ],
+        "analyticsChoice": true
+      },
+      {
+        "title": "Lo que este sitio guarda en tu navegador",
+        "content": [
+          "Dos elecciones se guardan en tu navegador, solo si las haces. Nunca se envían, y puedes borrarlas con los datos del sitio en tu navegador:",
+          ["El idioma que eliges en el menú de idiomas.", "Tu negativa a que se te cuente."]
         ]
       },
       {
         "title": "Quién recibe datos",
         "content": [
+          "Las estadísticas se almacenan en Francia, en Gravelines, en el proveedor OVH.",
           "El sitio está alojado en GitHub Pages, en Estados Unidos. GitHub registra la dirección IP de los visitantes para garantizar la seguridad de su servicio. Esta transferencia está cubierta por el Marco de Privacidad de Datos UE-EE. UU., al que GitHub está adherido.",
           "Si nos escribes, tu mensaje y tu dirección solo sirven para responderte. Se borran como máximo tres años después del último intercambio."
         ],
@@ -129,6 +156,8 @@
         "title": "Tus derechos",
         "content": [
           "Puedes pedir acceder a tus datos, corregirlos, borrarlos, limitar su uso u oponerte a él. Escríbenos: tendrás una respuesta en un mes.",
+          "Las estadísticas no contienen ni tu nombre ni tu dirección IP, así que es posible que no podamos encontrar tus visitas en ellas.",
+          "No se toma ninguna decisión automática a partir de estos datos, y puedes usar el sitio sin que se te cuente.",
           "También puedes presentar una reclamación ante la CNIL, la autoridad francesa, o ante la autoridad de tu país."
         ],
         "links": [

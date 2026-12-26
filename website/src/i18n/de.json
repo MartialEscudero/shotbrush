@@ -72,11 +72,19 @@
     "language": "Sprache:",
     "credit": "Von"
   },
+  "choice": {
+    "stop": "Meine Besuche nicht mehr zählen",
+    "resume": "Meine Besuche wieder zählen",
+    "counted": "Deine Besuche auf dieser Website werden gezählt.",
+    "stopped": "Deine Besuche auf dieser Website werden in diesem Browser nicht gezählt.",
+    "blocked": "Dein Browser blockiert das Speichern dieser Auswahl, sie kann nicht behalten werden.",
+    "noScript": "JavaScript ist in deinem Browser deaktiviert: Deine Besuche werden nicht gezählt."
+  },
   "privacy": {
     "title": "Datenschutzerklärung - ShotBrush",
-    "description": "Die Erweiterung ShotBrush erfasst keine Daten, und diese Website hat weder Cookies noch Statistiken. Was gelesen und gespeichert wird, einfach erklärt.",
+    "description": "Die Erweiterung ShotBrush erfasst keine Daten. Diese Website zählt ihre Besuche ohne Cookies. Was gelesen, gespeichert und gesendet wird.",
     "heading": "Datenschutzerklärung",
-    "summary": "Die Erweiterung ShotBrush erfasst keine Daten: Deine Screenshots bleiben in deinem Browser. Diese Website hat weder Cookies noch Statistiken.",
+    "summary": "Die Erweiterung ShotBrush erfasst keine Daten: Deine Screenshots bleiben in deinem Browser. Diese Website zählt ihre Besuche, ohne Cookies.",
     "sections": [
       {
         "title": "Wer für deine Daten verantwortlich ist",
@@ -106,15 +114,34 @@
         ]
       },
       {
-        "title": "Diese Website",
+        "title": "Die Statistik dieser Website",
         "content": [
-          "Diese Website setzt keine Cookies und zählt ihre Besuche nicht. Wenn du im Menü eine Sprache wählst, wird diese Wahl in deinem Browser gespeichert und nie gesendet.",
-          "Die Links von Panoplie zu dieser Website tragen eine feste Kennung, die nur angibt, woher der Besuch kommt. Diese Website zeichnet sie nicht auf und entfernt sie aus der Adresse."
+          "Diese Website zählt ihre Besuche mit Umami, einem Open-Source-Werkzeug auf einem Server des Autors. Es setzt keine Cookies und verfolgt dich nicht von einer Website zur anderen.",
+          "Bei jedem Besuch erfasst Umami:",
+          [
+            "Die angesehene Seite, ihr Titel und die Website, von der du kommst.",
+            "Dein Browser, dein Betriebssystem, dein Gerätetyp, deine Sprache und deine Bildschirmgröße.",
+            "Ein ungefährer Standort: Land, Region und Stadt."
+          ],
+          "Deine IP-Adresse dient dazu, diesen Standort zu schätzen und Besuche zu unterscheiden. Sie wird nicht gespeichert.",
+          "Zweck: zu wissen, wie viele Personen die Website besuchen, woher sie kommen und was sie lesen. Rechtsgrundlage: das berechtigte Interesse des Autors, die Nutzung der Website zu messen und sie zu verbessern (Artikel 6 Absatz 1 Buchstabe f DSGVO).",
+          "Diese Zahlen werden 25 Monate aufbewahrt und dann gelöscht. Sie werden weder verkauft noch weitergegeben noch mit anderen Daten verknüpft.",
+          "Die Links von Panoplie zu dieser Website tragen eine feste Kennung, die nur angibt, woher der Besuch kommt. Sie wird aus der Adresse entfernt, sobald die Seite geladen ist.",
+          "Du kannst dieser Zählung jederzeit widersprechen, in diesem Browser:"
+        ],
+        "analyticsChoice": true
+      },
+      {
+        "title": "Was diese Website in deinem Browser speichert",
+        "content": [
+          "Zwei Entscheidungen werden in deinem Browser gespeichert, nur wenn du sie triffst. Sie werden nie gesendet, und du kannst sie mit den Websitedaten in deinem Browser löschen:",
+          ["Die Sprache, die du im Sprachmenü wählst.", "Deine Ablehnung, gezählt zu werden."]
         ]
       },
       {
         "title": "Wer Daten erhält",
         "content": [
+          "Die Statistik wird in Frankreich gespeichert, in Gravelines, beim Anbieter OVH.",
           "Die Website wird von GitHub Pages in den USA gehostet. GitHub speichert die IP-Adresse der Besucher, um seinen Dienst zu sichern. Diese Übermittlung ist durch das EU-US Data Privacy Framework abgedeckt, dem GitHub beigetreten ist.",
           "Wenn du uns schreibst, werden deine Nachricht und deine Adresse nur für die Antwort verwendet. Sie werden spätestens drei Jahre nach dem letzten Austausch gelöscht."
         ],
@@ -129,6 +156,8 @@
         "title": "Deine Rechte",
         "content": [
           "Du kannst Auskunft über deine Daten, ihre Berichtigung, Löschung oder die Einschränkung ihrer Nutzung verlangen oder ihr widersprechen. Schreib uns: Du bekommst innerhalb eines Monats eine Antwort.",
+          "Die Statistik enthält weder deinen Namen noch deine IP-Adresse. Es kann daher sein, dass wir deine Besuche darin nicht finden können.",
+          "Aus diesen Daten wird keine automatische Entscheidung getroffen, und du kannst die Website nutzen, ohne gezählt zu werden.",
           "Du kannst dich auch bei der französischen Behörde CNIL oder bei der Behörde deines Landes beschweren."
         ],
         "links": [

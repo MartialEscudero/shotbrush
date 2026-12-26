@@ -12,10 +12,11 @@ export default defineConfig({
         "default-src 'none'",
         "img-src 'self'",
         "font-src 'self'",
+        'connect-src https://stats.lab.martialescudero.com',
         "base-uri 'none'",
         "form-action 'none'",
       ],
-      scriptDirective: { resources: ["'self'"] },
+      scriptDirective: { resources: ["'self'", 'https://stats.lab.martialescudero.com'] },
     },
   },
 });

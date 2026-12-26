@@ -1,7 +1,7 @@
 ---
 import '../styles/site.css';
 import SiteFooter from '../components/SiteFooter.astro';
-import { authorUrl, licenseUrl, repositoryUrl, stores } from '../config';
+import { analytics, authorUrl, licenseUrl, repositoryUrl, stores } from '../config';
 import { defaultLocale, locales, pagePath, type Locale, type PageName } from '../i18n';
 
 interface Props {
@@ -99,6 +99,13 @@ const structuredData = {
       import '../scripts/arrival';
       import '../scripts/language-menu';
     </script>
+    <script
+      is:inline
+      defer
+      src={analytics.script}
+      data-website-id={analytics.websiteId}
+      data-domains={analytics.domains}
+      data-before-send={analytics.beforeSend}></script>
   </head>
   <body>
     <a class="skip-link" href="#content">{texts.common.skip}</a>

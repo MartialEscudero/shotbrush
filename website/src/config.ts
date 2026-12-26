@@ -32,3 +32,10 @@ export const stores: Store[] = [
   { name: 'Firefox', logo: '/logos/firefox.svg', url: null },
   { name: 'Edge', logo: '/logos/edge.svg', url: null },
 ];
+
+export const analytics = {
+  script: 'https://stats.lab.martialescudero.com/script.js',
+  websiteId: '26823ca7-bd04-4d90-b33a-340868bd4590',
+  domains: 'shotbrush.panoplie.app',
+  beforeSend: 'shotbrushBeforeSend',
+};
