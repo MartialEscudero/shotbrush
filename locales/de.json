@@ -1,0 +1,51 @@
+{
+  "menu": {
+    "openImage": "Bild öffnen",
+    "settings": "Einstellungen",
+    "credit": "von Panoplie"
+  },
+  "credit": {
+    "tool": "Ein Werkzeug von",
+    "author": "entwickelt von",
+    "newTab": "(neuer Tab)"
+  },
+  "support": {
+    "rate": "Eine Bewertung schreiben",
+    "rateHint": "Eine Bewertung im Store hilft, ShotBrush bekannter zu machen",
+    "rateSoon": "Bald, im Store deines Browsers",
+    "source": "Frei und Open Source",
+    "sourceHint": "Den Code lesen, eine Idee vorschlagen oder auf GitHub mitmachen",
+    "report": "Ein Problem melden",
+    "reportHint": "Ein Fehler, ein Übersetzungsfehler, eine Idee",
+    "panoplie": "Panoplie entdecken",
+    "panoplieHint": "SEO, Barrierefreiheit, Farben, Schriften: kostenlose Werkzeuge fürs Web"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "language": {
+      "legend": "Sprache",
+      "system": "Browser",
+      "error": "Die Sprache konnte nicht gespeichert werden: $1",
+      "loadError": "Die gewählte Sprache konnte nicht gelesen werden: $1"
+    },
+    "theme": {
+      "legend": "Darstellung",
+      "system": "System",
+      "light": "Hell",
+      "dark": "Dunkel",
+      "error": "Die Darstellung konnte nicht gespeichert werden: $1",
+      "loadError": "Die gewählte Darstellung konnte nicht gelesen werden: $1"
+    },
+    "shortcuts": {
+      "title": "Tastenkürzel",
+      "menu": "Menü öffnen",
+      "none": "Keines",
+      "change": "Tastenkürzel ändern",
+      "readError": "Das Tastenkürzel konnte nicht gelesen werden: $1",
+      "openError": "Die Einstellungen für Tastenkürzel konnten nicht geöffnet werden: $1"
+    },
+    "about": "Über",
+    "privacy": "Es werden keine Daten erfasst: Deine Aufnahmen verlassen nie deinen Browser.",
+    "version": "Version $1"
+  }
+}

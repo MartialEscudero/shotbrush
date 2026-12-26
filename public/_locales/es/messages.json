@@ -1,0 +1,20 @@
+{
+  "language": {
+    "message": "es"
+  },
+  "extName": {
+    "message": "ShotBrush - Captura de página entera y editor"
+  },
+  "extDescription": {
+    "message": "Captura una página entera, una zona o la página visible, y recorta, anota o difumina la imagen. Privado y open source, de Panoplie."
+  },
+  "commandVisible": {
+    "message": "Capturar la página visible"
+  },
+  "commandZone": {
+    "message": "Capturar una zona"
+  },
+  "commandPage": {
+    "message": "Capturar la página entera"
+  }
+}

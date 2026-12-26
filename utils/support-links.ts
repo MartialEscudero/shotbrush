@@ -1,0 +1,18 @@
+// A store without an address (null) has its rating button disabled.
+const storeReviewUrls: Record<string, string | null> = {
+  chrome: null,
+  edge: null,
+  firefox: null,
+};
+
+export const storeReviewUrl = storeReviewUrls[import.meta.env.BROWSER] ?? null;
+
+export const contributeUrl = 'https://github.com/MartialEscudero/shotbrush';
+
+export const issueReportUrl = `${contributeUrl}/issues`;
+
+export const panoplieUrl =
+  'https://panoplie.app/?utm_source=shotbrush&utm_medium=extension&utm_campaign=credit';
+
+export const authorUrl =
+  'https://martialescudero.com/?utm_source=shotbrush&utm_medium=extension&utm_campaign=credit';

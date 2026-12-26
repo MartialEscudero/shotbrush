@@ -1,0 +1,51 @@
+{
+  "menu": {
+    "openImage": "Abrir una imagen",
+    "settings": "Ajustes",
+    "credit": "de Panoplie"
+  },
+  "credit": {
+    "tool": "Una herramienta de",
+    "author": "creada por",
+    "newTab": "(nueva pestaña)"
+  },
+  "support": {
+    "rate": "Dejar una reseña",
+    "rateHint": "Una valoración en la tienda ayuda a dar a conocer ShotBrush",
+    "rateSoon": "Pronto, en la tienda de tu navegador",
+    "source": "Libre y de código abierto",
+    "sourceHint": "Leer el código, proponer una idea o contribuir en GitHub",
+    "report": "Informar de un problema",
+    "reportHint": "Un error, una traducción incorrecta, una idea",
+    "panoplie": "Descubrir Panoplie",
+    "panoplieHint": "SEO, accesibilidad, colores, fuentes: herramientas gratuitas para la web"
+  },
+  "settings": {
+    "title": "Ajustes",
+    "language": {
+      "legend": "Idioma",
+      "system": "Navegador",
+      "error": "No se pudo guardar el idioma: $1",
+      "loadError": "No se pudo leer el idioma elegido: $1"
+    },
+    "theme": {
+      "legend": "Apariencia",
+      "system": "Sistema",
+      "light": "Claro",
+      "dark": "Oscuro",
+      "error": "No se pudo guardar la apariencia: $1",
+      "loadError": "No se pudo leer la apariencia elegida: $1"
+    },
+    "shortcuts": {
+      "title": "Atajos de teclado",
+      "menu": "Abrir el menú",
+      "none": "Ninguno",
+      "change": "Cambiar los atajos",
+      "readError": "No se pudo leer el atajo: $1",
+      "openError": "No se pudo abrir la configuración de atajos: $1"
+    },
+    "about": "Acerca de",
+    "privacy": "No se recoge ningún dato: tus capturas nunca salen de tu navegador.",
+    "version": "Versión $1"
+  }
+}

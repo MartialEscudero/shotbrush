@@ -1,0 +1,34 @@
+---
+import type { Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+  name: 'editor' | 'menu' | 'export';
+  eager?: boolean;
+}
+
+const { locale, name, eager = false } = Astro.props;
+const { title, text, alt } = locale.texts.shots[name];
+const folder = `/images/${locale.lang}`;
+---
+
+<section class:list={['shot', eager && 'shot--wide']}>
+  <h2 class:list={['shot__title', eager && 'shot__title--large']}>{title}</h2>
+  <p class="shot__text">{text}</p>
+  <picture class="shot__picture">
+    <source
+      media="(width < 48rem)"
+      srcset={`${folder}/${name}-small.webp`}
+      width="720"
+      height="760"
+    />
+    <img
+      class="shot__image"
+      src={`${folder}/${name}.webp`}
+      width="1280"
+      height="800"
+      alt={alt}
+      loading={eager ? 'eager' : 'lazy'}
+    />
+  </picture>
+</section>

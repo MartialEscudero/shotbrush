@@ -1,0 +1,27 @@
+.logo {
+  display: block;
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.logo--loading {
+  --logo-animation: logo-focus 1.6s ease-in-out infinite;
+
+  width: 4.5rem;
+  height: 4.5rem;
+}
+
+.logo__lens {
+  transform-origin: 256px 276px;
+  animation: var(--logo-animation, none);
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@keyframes logo-focus {
+  50% {
+    transform: scale(0.78);
+  }
+}

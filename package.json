@@ -1,0 +1,59 @@
+{
+  "name": "shotbrush",
+  "description": "Full page screenshots and an image editor, in one browser extension.",
+  "version": "0.1.0",
+  "license": "MPL-2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "dev": "wxt",
+    "dev:edge": "wxt -b edge",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build",
+    "build:edge": "wxt build -b edge",
+    "build:firefox": "wxt build -b firefox",
+    "zip": "wxt zip && wxt zip -b edge && wxt zip -b firefox",
+    "screenshots": "wxt build && node scripts/site-screenshots/make.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:css": "stylelint \"**/*.scss\"",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run lint && npm run lint:css && npm run format:check && npm run test && npm run build && npm run build:firefox",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "@radix-ui/react-tooltip": "^1.5.1",
+    "lucide-react": "^1.94.0",
+    "pdfmake": "^0.3.16",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "shotbrush-core": "https://github.com/MartialEscudero/shotbrush-core/archive/refs/tags/v0.1.0.tar.gz"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@wxt-dev/module-react": "^1.2.2",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-jsx-a11y-x": "^0.2.1",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "postcss-scss": "^4.0.9",
+    "prettier": "^3.10.3",
+    "sass": "^1.109.0",
+    "stylelint": "^18.2.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2",
+    "wxt": "^0.21.5"
+  },
+  "overrides": {
+    "domutils": "^4.1.0"
+  }
+}

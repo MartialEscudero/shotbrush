@@ -1,0 +1,101 @@
+---
+import { issuesUrl, panoplieUrl, repositoryUrl, stores } from '../config';
+import type { Locale } from '../i18n';
+import Brand from './Brand.astro';
+import GitHubIcon from './GitHubIcon.astro';
+import Shot from './Shot.astro';
+import StoreList from './StoreList.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const { texts } = locale;
+const facts = ['privacy', 'free', 'access'] as const;
+const reviewStores = stores.filter((store) => store.reviewUrl);
+---
+
+<main class="landing" id="content" tabindex="-1">
+  <div class="mosaic" aria-hidden="true"></div>
+  <div class="landing__intro">
+    <Brand texts={texts} />
+    <h1 class="landing__title">{texts.home.heading}</h1>
+    <p class="landing__text">{texts.home.intro}</p>
+    <div class="landing__install">
+      <StoreList texts={texts} />
+      <a class="store store--wide" href={repositoryUrl}>
+        <GitHubIcon large />
+        <span class="store__name">
+          <span class="visually-hidden">{texts.stores.source} </span>
+          GitHub
+        </span>
+      </a>
+    </div>
+  </div>
+  <div class="landing__shots">
+    <Shot locale={locale} name="editor" eager />
+    <Shot locale={locale} name="menu" />
+    <Shot locale={locale} name="export" />
+  </div>
+  <div class="landing__facts">
+    {
+      facts.map((fact) => (
+        <section class="fact">
+          <img class="fact__icon" src={`/icons/${fact}.svg`} width="48" height="48" alt="" />
+          <h2 class="fact__title">{texts.facts[fact].title}</h2>
+          <p class="fact__text">{texts.facts[fact].text}</p>
+        </section>
+      ))
+    }
+  </div>
+  <div class="landing__cards">
+    <section class="card card--dark">
+      <h2 class="card__title">{texts.openSource.title}</h2>
+      <p class="card__text">{texts.openSource.text}</p>
+      <ul class="card__actions" role="list">
+        <li>
+          <a class="button button--light" href={repositoryUrl}>
+            <GitHubIcon />
+            {texts.openSource.source}
+          </a>
+        </li>
+        <li>
+          <a class="button button--outline" href={issuesUrl}>{texts.openSource.idea}</a>
+        </li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2 class="card__title">{texts.review.title}</h2>
+      <p class="card__text">{texts.review.text}</p>
+      {
+        reviewStores.length === 0 ? (
+          <p class="card__note">{texts.review.soon}</p>
+        ) : (
+          <ul class="card__actions" role="list">
+            {reviewStores.map((store) => (
+              <li>
+                <a class="button" href={store.reviewUrl}>
+                  <span class="visually-hidden">{texts.review.on} </span>
+                  {store.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </section>
+    <section class="card card--wide">
+      <img class="card__logo" src="/logos/panoplie.svg" width="72" height="72" alt="" />
+      <div class="card__body">
+        <h2 class="card__title">{texts.panoplie.title}</h2>
+        <p class="card__text">{texts.panoplie.text}</p>
+      </div>
+      <a class="button button--dark" href={panoplieUrl}>{texts.panoplie.link}</a>
+    </section>
+  </div>
+</main>
+
+<script>
+  import '../scripts/mosaic';
+</script>

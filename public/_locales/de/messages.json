@@ -1,0 +1,20 @@
+{
+  "language": {
+    "message": "de"
+  },
+  "extName": {
+    "message": "ShotBrush - Ganze Seite aufnehmen & Bildeditor"
+  },
+  "extDescription": {
+    "message": "Nimm eine ganze Seite, einen Bereich oder die sichtbare Seite auf und bearbeite das Bild. Privat und Open Source, von Panoplie."
+  },
+  "commandVisible": {
+    "message": "Sichtbare Seite aufnehmen"
+  },
+  "commandZone": {
+    "message": "Einen Bereich aufnehmen"
+  },
+  "commandPage": {
+    "message": "Ganze Seite aufnehmen"
+  }
+}

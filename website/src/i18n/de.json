@@ -1,0 +1,235 @@
+{
+  "home": {
+    "title": "ShotBrush: Screenshot der ganzen Seite und Bildeditor",
+    "description": "Kostenlose Open-Source-Erweiterung: ganze Seite, sichtbaren Teil oder Bereich aufnehmen, dann beschriften, unkenntlich machen und als PNG, JPEG, WebP oder PDF speichern.",
+    "heading": "Die ganze Seite aufnehmen und gleich bearbeiten",
+    "intro": "ShotBrush ist eine Browser-Erweiterung. Ein Klick nimmt die Seite auf, auch eine lange, dann öffnet sich ein Editor zum Zuschneiden, Beschriften, Unkenntlichmachen und Exportieren."
+  },
+  "common": {
+    "skip": "Zum Inhalt springen",
+    "updated": "Stand: 26. Dezember 2026",
+    "maker": "von Panoplie"
+  },
+  "stores": {
+    "label": "Erweiterung installieren",
+    "add": "ShotBrush hinzufügen zu",
+    "soon": "bald",
+    "source": "Quellcode ansehen auf"
+  },
+  "shots": {
+    "editor": {
+      "title": "Ein richtiger Editor hinter dem Screenshot",
+      "text": "Pfeile, Rahmen, Text, nummerierte Schritte, Textmarker, Lupe und Unschärfe: Das Bild ist bereit zum Verschicken.",
+      "alt": "Der Editor von ShotBrush mit einer beschrifteten ganzen Seite: ein Rahmen, ein Pfeil, ein Text, zwei nummerierte Schritte und unkenntlich gemachte Kontaktdaten."
+    },
+    "menu": {
+      "title": "Ganze Seite, sichtbare Seite oder Bereich",
+      "text": "Ein kleines Menü erscheint unten auf der Seite, per Klick oder mit Alt+Umschalt+S.",
+      "alt": "Das Menü von ShotBrush unten auf einer Webseite, mit den drei Aufnahmen, der Verzögerung und der Schaltfläche zum Öffnen eines Bildes."
+    },
+    "export": {
+      "title": "PNG, JPEG, WebP oder PDF",
+      "text": "Füge einen farbigen Rand hinzu, wähle die Größe und lade das Bild herunter oder kopiere es.",
+      "alt": "Das Exportmenü von ShotBrush mit den vier Formaten und den Größen, neben einem Screenshot mit blauem Rand."
+    }
+  },
+  "facts": {
+    "privacy": {
+      "title": "Keine Datenerfassung",
+      "text": "Deine Screenshots verlassen nie deinen Browser."
+    },
+    "free": {
+      "title": "Kostenlos, ohne Wasserzeichen",
+      "text": "Kein Konto, keine Bezahlversion, keine Werbung."
+    },
+    "access": {
+      "title": "Zugriff nur per Klick",
+      "text": "ShotBrush sieht eine Seite nur, wenn du sie aufnehmen lässt."
+    }
+  },
+  "openSource": {
+    "title": "Frei und Open Source",
+    "text": "Der ganze Code ist öffentlich: Du kannst prüfen, was die Erweiterung macht, ihn weiterverwenden und verbessern.",
+    "source": "Code auf GitHub ansehen",
+    "idea": "Eine Idee vorschlagen"
+  },
+  "review": {
+    "title": "Deine Bewertung zählt",
+    "text": "ShotBrush ist kostenlos und ohne Werbung: Eine Bewertung im Store deines Browsers macht es bekannter.",
+    "soon": "Bald, sobald ShotBrush in den Stores ist.",
+    "on": "Bewertung schreiben im Store von"
+  },
+  "panoplie": {
+    "title": "Entdecke auch Panoplie",
+    "text": "Der Web-Werkzeugkasten vom selben Autor: SEO, Barrierefreiheit, Leistung, Farben und Schriften in einer kostenlosen Erweiterung.",
+    "link": "Panoplie entdecken"
+  },
+  "footer": {
+    "label": "Informationen",
+    "privacy": "Datenschutz",
+    "legal": "Impressum",
+    "source": "Quellcode auf",
+    "language": "Sprache:",
+    "credit": "Von"
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung - ShotBrush",
+    "description": "Die Erweiterung ShotBrush erfasst keine Daten, und diese Website hat weder Cookies noch Statistiken. Was gelesen und gespeichert wird, einfach erklärt.",
+    "heading": "Datenschutzerklärung",
+    "summary": "Die Erweiterung ShotBrush erfasst keine Daten: Deine Screenshots bleiben in deinem Browser. Diese Website hat weder Cookies noch Statistiken.",
+    "sections": [
+      {
+        "title": "Wer für deine Daten verantwortlich ist",
+        "content": [
+          "Martial Escudero, Autor von ShotBrush, ist verantwortlich für die Verarbeitung der auf dieser Seite beschriebenen Daten im Sinne der Datenschutz-Grundverordnung der Europäischen Union (DSGVO)."
+        ]
+      },
+      {
+        "title": "Was die Erweiterung liest",
+        "content": [
+          "ShotBrush liest eine Seite nur, wenn du es verlangst, per Klick oder Tastenkürzel. Die Erweiterung macht daraus ein Bild und öffnet es in ihrem Editor. Sie liest auch die Bilder, die du auswählst oder einfügst.",
+          "Alles geschieht in deinem Browser. Die Erweiterung sendet keine Anfragen: Nichts geht an den Autor von ShotBrush oder an Dritte."
+        ]
+      },
+      {
+        "title": "Was die Erweiterung speichert",
+        "content": [
+          "ShotBrush speichert deine Einstellungen: Sprache, Design, Exportformat und Qualität. Sie liegen in deinem Browser, der sie zwischen deinen Geräten synchronisieren kann, wenn du angemeldet bist. Um sie zu löschen, deinstalliere die Erweiterung.",
+          "Screenshots werden nie gespeichert: Sie verschwinden, wenn du den Editor schließt, außer du lädst sie herunter."
+        ]
+      },
+      {
+        "title": "Die Zugriffe der Erweiterung",
+        "content": [
+          "ShotBrush hat keinen Zugriff auf alle Websites. Der Browser öffnet der Erweiterung nur den aktuellen Tab, wenn du sie benutzt.",
+          "In Chrome und Edge fragt die Schaltfläche „Bild einfügen“ beim ersten Mal nach Zugriff auf die Zwischenablage."
+        ]
+      },
+      {
+        "title": "Diese Website",
+        "content": [
+          "Diese Website setzt keine Cookies und zählt ihre Besuche nicht. Wenn du im Menü eine Sprache wählst, wird diese Wahl in deinem Browser gespeichert und nie gesendet.",
+          "Die Links von Panoplie zu dieser Website tragen eine feste Kennung, die nur angibt, woher der Besuch kommt. Diese Website zeichnet sie nicht auf und entfernt sie aus der Adresse."
+        ]
+      },
+      {
+        "title": "Wer Daten erhält",
+        "content": [
+          "Die Website wird von GitHub Pages in den USA gehostet. GitHub speichert die IP-Adresse der Besucher, um seinen Dienst zu sichern. Diese Übermittlung ist durch das EU-US Data Privacy Framework abgedeckt, dem GitHub beigetreten ist.",
+          "Wenn du uns schreibst, werden deine Nachricht und deine Adresse nur für die Antwort verwendet. Sie werden spätestens drei Jahre nach dem letzten Austausch gelöscht."
+        ],
+        "links": [
+          {
+            "text": "Datenschutzerklärung von GitHub lesen (auf Englisch)",
+            "to": "githubPrivacy"
+          }
+        ]
+      },
+      {
+        "title": "Deine Rechte",
+        "content": [
+          "Du kannst Auskunft über deine Daten, ihre Berichtigung, Löschung oder die Einschränkung ihrer Nutzung verlangen oder ihr widersprechen. Schreib uns: Du bekommst innerhalb eines Monats eine Antwort.",
+          "Du kannst dich auch bei der französischen Behörde CNIL oder bei der Behörde deines Landes beschweren."
+        ],
+        "links": [
+          {
+            "text": "An contact@panoplie.app schreiben",
+            "to": "email"
+          },
+          {
+            "text": "Beschwerde bei der CNIL einreichen (auf Französisch)",
+            "to": "cnil"
+          },
+          {
+            "text": "Behörde deines Landes finden (auf Englisch)",
+            "to": "authorities"
+          }
+        ]
+      }
+    ]
+  },
+  "legal": {
+    "title": "Impressum - ShotBrush",
+    "description": "Herausgeber, Hoster und Lizenz der Website shotbrush.panoplie.app und der Browser-Erweiterung ShotBrush.",
+    "heading": "Impressum",
+    "summary": "Wer shotbrush.panoplie.app veröffentlicht und hostet.",
+    "sections": [
+      {
+        "title": "Herausgeber",
+        "content": [
+          "Die Website wird von Martial Escudero herausgegeben und inhaltlich verantwortet. ShotBrush ist ein kostenloses, persönliches Projekt, von derselben Person gestaltet und entwickelt."
+        ],
+        "links": [
+          {
+            "text": "An contact@panoplie.app schreiben",
+            "to": "email"
+          },
+          {
+            "text": "Website von Martial Escudero besuchen",
+            "to": "author"
+          }
+        ]
+      },
+      {
+        "title": "Hoster",
+        "content": ["GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA."]
+      },
+      {
+        "title": "Open-Source-Lizenz",
+        "content": [
+          "ShotBrush und diese Website sind freie Software unter der Mozilla Public License 2.0. Alle dürfen den Code lesen, verwenden, ändern und teilen, solange geänderte Dateien dieselbe Lizenz behalten."
+        ],
+        "links": [
+          {
+            "text": "Mozilla Public License 2.0 lesen (auf Englisch)",
+            "to": "license"
+          },
+          {
+            "text": "Quellcode auf GitHub ansehen",
+            "to": "source"
+          }
+        ]
+      },
+      {
+        "title": "Personenbezogene Daten",
+        "content": [
+          "Die Datenschutzerklärung beschreibt, welche Daten warum verarbeitet werden und welche Rechte du hast."
+        ],
+        "links": [
+          {
+            "text": "Datenschutzerklärung lesen",
+            "to": "privacy"
+          }
+        ]
+      },
+      {
+        "title": "Marken",
+        "content": [
+          "Chrome, Firefox und Edge sind Marken ihrer Inhaber, die in keiner Verbindung zu ShotBrush stehen."
+        ]
+      }
+    ]
+  },
+  "releases": {
+    "title": "Neuerungen - ShotBrush",
+    "description": "Die Versionen der Browser-Erweiterung ShotBrush und was sich mit jeder ändert, von der neuesten bis zur ersten.",
+    "heading": "Neuerungen",
+    "summary": "Was sich in ShotBrush ändert, Version für Version.",
+    "contents": "Versionen",
+    "sections": [
+      {
+        "id": "v0.1.0",
+        "title": "Version 0.1.0",
+        "content": [
+          "In Vorbereitung: Diese Version ist noch nicht in den Stores.",
+          [
+            "Aufnahme der sichtbaren Seite, eines Bereichs oder der ganzen Seite, auf Wunsch mit Verzögerung.",
+            "Editor: Zuschneiden, Pfeil, Formen, Freihand, Textmarker, Text, nummerierte Schritte, Lupe, Unschärfe und farbiger Rand.",
+            "Export als PNG, JPEG, WebP oder PDF, oder Kopie des Bildes.",
+            "Auf Deutsch, Englisch, Französisch und Spanisch."
+          ]
+        ]
+      }
+    ]
+  }
+}

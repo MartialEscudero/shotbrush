@@ -1,0 +1,237 @@
+{
+  "home": {
+    "title": "ShotBrush: Full Page Screenshot & Image Editor",
+    "description": "Free and open source extension: capture a full page, the visible part or an area, then annotate, blur and export the image as PNG, JPEG, WebP or PDF.",
+    "heading": "Capture the full page, then edit the image",
+    "intro": "ShotBrush is a browser extension. One click captures the page, even a long one, then an editor opens to crop, annotate, blur and export."
+  },
+  "common": {
+    "skip": "Skip to content",
+    "updated": "Updated on December 26, 2026",
+    "maker": "by Panoplie"
+  },
+  "stores": {
+    "label": "Install the extension",
+    "add": "Add ShotBrush to",
+    "soon": "soon",
+    "source": "See the source code on"
+  },
+  "shots": {
+    "editor": {
+      "title": "A real editor behind the screenshot",
+      "text": "Arrows, frames, text, numbered steps, highlighter, magnifier and blur: the image is ready to send.",
+      "alt": "The ShotBrush editor, with a full page annotated: a frame, an arrow, a text, two numbered steps and blurred contact details."
+    },
+    "menu": {
+      "title": "Full page, visible page or precise area",
+      "text": "A small menu shows at the bottom of the page, on a click or with Alt+Shift+S.",
+      "alt": "The ShotBrush menu at the bottom of a web page, with the three captures, the delay and the button to open an image."
+    },
+    "export": {
+      "title": "PNG, JPEG, WebP or PDF",
+      "text": "Add a colored margin, choose the size, then download or copy the image.",
+      "alt": "The ShotBrush export menu, with the four formats and the sizes, next to a screenshot with a blue margin."
+    }
+  },
+  "facts": {
+    "privacy": {
+      "title": "No data collected",
+      "text": "Your screenshots never leave your browser."
+    },
+    "free": {
+      "title": "Free, with no watermark",
+      "text": "No account, no paid version, no ads."
+    },
+    "access": {
+      "title": "Access on a click",
+      "text": "ShotBrush only sees a page when you ask it to capture it."
+    }
+  },
+  "openSource": {
+    "title": "Free and open source",
+    "text": "All the code is public: you can check what the extension does, reuse it and improve it.",
+    "source": "See the code on GitHub",
+    "idea": "Suggest an idea"
+  },
+  "review": {
+    "title": "Your review matters",
+    "text": "ShotBrush is free and has no ads: a rating on your browser's store helps others find it.",
+    "soon": "Soon, as soon as ShotBrush is in the stores.",
+    "on": "Leave a review on the store of"
+  },
+  "panoplie": {
+    "title": "Discover Panoplie too",
+    "text": "The web toolbox by the same author: SEO, accessibility, performance, colors and fonts, in one free extension.",
+    "link": "Discover Panoplie"
+  },
+  "footer": {
+    "label": "Information",
+    "privacy": "Privacy",
+    "legal": "Legal notice",
+    "source": "Source code on",
+    "language": "Language:",
+    "credit": "By"
+  },
+  "privacy": {
+    "title": "Privacy policy - ShotBrush",
+    "description": "The ShotBrush extension collects no data, and this site has no cookies and no statistics. What is read and kept, explained simply.",
+    "heading": "Privacy policy",
+    "summary": "The ShotBrush extension collects no data: your screenshots stay in your browser. This site has no cookies and no statistics.",
+    "sections": [
+      {
+        "title": "Who is responsible for your data",
+        "content": [
+          "Martial Escudero, the author of ShotBrush, is the controller of the data described on this page, within the meaning of the European Union's General Data Protection Regulation (GDPR)."
+        ]
+      },
+      {
+        "title": "What the extension reads",
+        "content": [
+          "ShotBrush reads a page only when you ask, with a click or a keyboard shortcut. It turns the page into an image, then opens this image in its editor. It also reads the images you choose or paste.",
+          "Everything happens in your browser. The extension sends no request: nothing goes to the author of ShotBrush or to a third party."
+        ]
+      },
+      {
+        "title": "What the extension keeps",
+        "content": [
+          "ShotBrush keeps your settings: language, theme, export format and quality. They are saved in your browser, which may sync them between your devices if you are signed in to it. To erase them, uninstall the extension.",
+          "Screenshots are never saved: they disappear when you close the editor, unless you download them."
+        ]
+      },
+      {
+        "title": "The extension's access",
+        "content": [
+          "ShotBrush does not have access to every site. The browser only opens the current tab to it, when you use it.",
+          "In Chrome and Edge, the \"Paste an image\" button asks for access to the clipboard the first time."
+        ]
+      },
+      {
+        "title": "This site",
+        "content": [
+          "This site sets no cookies and does not count its visits. If you choose a language in the menu, this choice is kept in your browser and is never sent.",
+          "The links from Panoplie to this site carry a fixed tag, which only says where the visit comes from. This site does not record it and removes it from the address."
+        ]
+      },
+      {
+        "title": "Who receives data",
+        "content": [
+          "The site is hosted by GitHub Pages, in the United States. GitHub records the IP address of visitors to keep its service secure. This transfer is covered by the EU-US Data Privacy Framework, which GitHub has joined.",
+          "If you write to us, your message and your address are only used to answer you. They are deleted three years after the last exchange at the latest."
+        ],
+        "links": [
+          {
+            "text": "Read GitHub's privacy statement",
+            "to": "githubPrivacy"
+          }
+        ]
+      },
+      {
+        "title": "Your rights",
+        "content": [
+          "You can ask to access, correct or delete your data, to limit its use, or object to it. Write to us: you will get an answer within a month.",
+          "You can also file a complaint with the CNIL, the French authority, or with the authority of your country."
+        ],
+        "links": [
+          {
+            "text": "Write to contact@panoplie.app",
+            "to": "email"
+          },
+          {
+            "text": "File a complaint with the CNIL (in French)",
+            "to": "cnil"
+          },
+          {
+            "text": "Find the authority of your country",
+            "to": "authorities"
+          }
+        ]
+      }
+    ]
+  },
+  "legal": {
+    "title": "Legal notice - ShotBrush",
+    "description": "Publisher, host and license of the shotbrush.panoplie.app site and of the ShotBrush browser extension.",
+    "heading": "Legal notice",
+    "summary": "Who publishes and hosts shotbrush.panoplie.app.",
+    "sections": [
+      {
+        "title": "Publisher",
+        "content": [
+          "The site is published by Martial Escudero, who is also the publication director. ShotBrush is a free, personal project, designed and developed by the same person."
+        ],
+        "links": [
+          {
+            "text": "Write to contact@panoplie.app",
+            "to": "email"
+          },
+          {
+            "text": "Visit Martial Escudero's site",
+            "to": "author"
+          }
+        ]
+      },
+      {
+        "title": "Host",
+        "content": [
+          "GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States."
+        ]
+      },
+      {
+        "title": "Open source license",
+        "content": [
+          "ShotBrush and this site are free software, under the Mozilla Public License 2.0. Anyone can read, use, change and share their code, provided that modified files keep the same license."
+        ],
+        "links": [
+          {
+            "text": "Read the Mozilla Public License 2.0",
+            "to": "license"
+          },
+          {
+            "text": "See the source code on GitHub",
+            "to": "source"
+          }
+        ]
+      },
+      {
+        "title": "Personal data",
+        "content": [
+          "The privacy policy explains which data is processed, why, and what your rights are."
+        ],
+        "links": [
+          {
+            "text": "Read the privacy policy",
+            "to": "privacy"
+          }
+        ]
+      },
+      {
+        "title": "Trademarks",
+        "content": [
+          "Chrome, Firefox and Edge are trademarks of their owners, who have no connection with ShotBrush."
+        ]
+      }
+    ]
+  },
+  "releases": {
+    "title": "What's new - ShotBrush",
+    "description": "The versions of the ShotBrush browser extension and what each one changes, from the latest to the first.",
+    "heading": "What's new",
+    "summary": "What changes in ShotBrush, version by version.",
+    "contents": "Versions",
+    "sections": [
+      {
+        "id": "v0.1.0",
+        "title": "Version 0.1.0",
+        "content": [
+          "In preparation: this version is not in the stores yet.",
+          [
+            "Capture of the visible page, an area or the full page, with an optional delay.",
+            "Editor: crop, arrow, shapes, freehand, highlighter, text, numbered steps, magnifier, blur and colored margin.",
+            "Export as PNG, JPEG, WebP or PDF, or copy of the image.",
+            "In English, French, Spanish and German."
+          ]
+        ]
+      }
+    ]
+  }
+}

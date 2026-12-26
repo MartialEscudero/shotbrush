@@ -1,0 +1,51 @@
+{
+  "menu": {
+    "openImage": "Open an image",
+    "settings": "Settings",
+    "credit": "by Panoplie"
+  },
+  "credit": {
+    "tool": "A tool by",
+    "author": "created by",
+    "newTab": "(new tab)"
+  },
+  "support": {
+    "rate": "Leave a review",
+    "rateHint": "A store review helps others find ShotBrush",
+    "rateSoon": "Soon, on your browser's store",
+    "source": "Free and open source",
+    "sourceHint": "Read the code, suggest an idea or contribute on GitHub",
+    "report": "Report a problem",
+    "reportHint": "A bug, a translation error, an idea",
+    "panoplie": "Discover Panoplie",
+    "panoplieHint": "SEO, accessibility, colors, fonts: free tools for the web"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": {
+      "legend": "Language",
+      "system": "Browser",
+      "error": "The language could not be saved: $1",
+      "loadError": "The chosen language could not be read: $1"
+    },
+    "theme": {
+      "legend": "Appearance",
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark",
+      "error": "The appearance could not be saved: $1",
+      "loadError": "The chosen appearance could not be read: $1"
+    },
+    "shortcuts": {
+      "title": "Keyboard shortcuts",
+      "menu": "Open the menu",
+      "none": "None",
+      "change": "Change the shortcuts",
+      "readError": "The shortcut could not be read: $1",
+      "openError": "The shortcut settings could not open: $1"
+    },
+    "about": "About",
+    "privacy": "No data collected: your captures never leave your browser.",
+    "version": "Version $1"
+  }
+}

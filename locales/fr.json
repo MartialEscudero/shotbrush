@@ -1,0 +1,51 @@
+{
+  "menu": {
+    "openImage": "Ouvrir une image",
+    "settings": "Réglages",
+    "credit": "par Panoplie"
+  },
+  "credit": {
+    "tool": "Un outil",
+    "author": "créé par",
+    "newTab": "(nouvel onglet)"
+  },
+  "support": {
+    "rate": "Laisser un avis",
+    "rateHint": "Une note sur le store aide ShotBrush à se faire connaître",
+    "rateSoon": "Bientôt, sur le store de votre navigateur",
+    "source": "Libre et open source",
+    "sourceHint": "Lire le code, proposer une idée ou contribuer sur GitHub",
+    "report": "Signaler un problème",
+    "reportHint": "Un bug, une erreur de traduction, une idée",
+    "panoplie": "Découvrir Panoplie",
+    "panoplieHint": "SEO, accessibilité, couleurs, polices : des outils gratuits pour le web"
+  },
+  "settings": {
+    "title": "Réglages",
+    "language": {
+      "legend": "Langue",
+      "system": "Navigateur",
+      "error": "La langue n'a pas pu être enregistrée : $1",
+      "loadError": "La langue choisie n'a pas pu être lue : $1"
+    },
+    "theme": {
+      "legend": "Apparence",
+      "system": "Système",
+      "light": "Clair",
+      "dark": "Sombre",
+      "error": "L'apparence n'a pas pu être enregistrée : $1",
+      "loadError": "L'apparence choisie n'a pas pu être lue : $1"
+    },
+    "shortcuts": {
+      "title": "Raccourcis clavier",
+      "menu": "Ouvrir le menu",
+      "none": "Aucun",
+      "change": "Modifier les raccourcis",
+      "readError": "Le raccourci n'a pas pu être lu : $1",
+      "openError": "Les réglages des raccourcis n'ont pas pu s'ouvrir : $1"
+    },
+    "about": "À propos",
+    "privacy": "Aucune donnée collectée : vos captures ne quittent jamais votre navigateur.",
+    "version": "Version $1"
+  }
+}

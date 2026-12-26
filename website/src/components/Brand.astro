@@ -1,0 +1,20 @@
+---
+import { panoplieFromBrandUrl } from '../config';
+import type { Texts } from '../i18n';
+
+interface Props {
+  texts: Texts;
+  href?: string;
+}
+
+const { texts, href } = Astro.props;
+const Tag = href ? 'a' : 'span';
+---
+
+<p class="brand">
+  <Tag class="brand__name" href={href}>
+    <img class="brand__logo" src="/logos/shotbrush.svg" width="48" height="48" alt="" />
+    ShotBrush
+  </Tag>
+  <a class="brand__maker" href={panoplieFromBrandUrl}>{texts.common.maker}</a>
+</p>

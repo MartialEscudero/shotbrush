@@ -1,0 +1,237 @@
+{
+  "home": {
+    "title": "ShotBrush : capture d'écran pleine page et éditeur d'image",
+    "description": "Extension gratuite et open source : capturez une page entière, la partie visible ou une zone, puis annotez, floutez et exportez l'image en PNG, JPEG, WebP ou PDF.",
+    "heading": "Capturez la page entière, retouchez l'image",
+    "intro": "ShotBrush est une extension de navigateur. Un clic capture la page, même longue, puis un éditeur s'ouvre pour rogner, annoter, flouter et exporter."
+  },
+  "common": {
+    "skip": "Aller au contenu",
+    "updated": "Mise à jour le 26 décembre 2026",
+    "maker": "par Panoplie"
+  },
+  "stores": {
+    "label": "Installer l'extension",
+    "add": "Ajouter ShotBrush à",
+    "soon": "bientôt",
+    "source": "Voir le code source sur"
+  },
+  "shots": {
+    "editor": {
+      "title": "Un vrai éditeur derrière la capture",
+      "text": "Flèches, cadres, texte, pastilles numérotées, surligneur, loupe et flou : l'image est prête à envoyer.",
+      "alt": "L'éditeur de ShotBrush, avec une page entière annotée : un cadre, une flèche, un texte, deux pastilles numérotées et des coordonnées floutées."
+    },
+    "menu": {
+      "title": "Page entière, visible, ou zone précise",
+      "text": "Un menu discret s'affiche en bas de la page, au clic ou avec Alt+Maj+S.",
+      "alt": "Le menu de ShotBrush en bas d'une page web, avec les trois captures, le délai et l'ouverture d'une image."
+    },
+    "export": {
+      "title": "PNG, JPEG, WebP ou PDF",
+      "text": "Ajoutez une marge colorée, choisissez la taille, puis téléchargez ou copiez l'image.",
+      "alt": "Le menu d'export de ShotBrush, avec les quatre formats et les tailles, à côté d'une capture entourée d'une marge bleue."
+    }
+  },
+  "facts": {
+    "privacy": {
+      "title": "Aucune donnée collectée",
+      "text": "Vos captures ne quittent jamais votre navigateur."
+    },
+    "free": {
+      "title": "Gratuit, sans filigrane",
+      "text": "Pas de compte, pas de version payante, pas de publicité."
+    },
+    "access": {
+      "title": "Un accès au clic",
+      "text": "ShotBrush ne voit une page que lorsque vous lui demandez de la capturer."
+    }
+  },
+  "openSource": {
+    "title": "Libre et open source",
+    "text": "Tout le code est public : vous pouvez vérifier ce que fait l'extension, le réutiliser et l'améliorer.",
+    "source": "Voir le code sur GitHub",
+    "idea": "Proposer une idée"
+  },
+  "review": {
+    "title": "Votre avis compte",
+    "text": "ShotBrush est gratuit et sans publicité : une note sur le store de votre navigateur l'aide à se faire connaître.",
+    "soon": "Bientôt, dès que ShotBrush sera sur les stores.",
+    "on": "Laisser un avis sur le store de"
+  },
+  "panoplie": {
+    "title": "Découvrez aussi Panoplie",
+    "text": "La boîte à outils du web par le même auteur : SEO, accessibilité, performance, couleurs et polices, dans une extension gratuite.",
+    "link": "Découvrir Panoplie"
+  },
+  "footer": {
+    "label": "Informations",
+    "privacy": "Confidentialité",
+    "legal": "Mentions légales",
+    "source": "Code source sur",
+    "language": "Langue :",
+    "credit": "Par"
+  },
+  "privacy": {
+    "title": "Politique de confidentialité - ShotBrush",
+    "description": "L'extension ShotBrush ne collecte aucune donnée et ce site n'a ni cookie ni statistiques. Ce qui est lu et gardé, expliqué simplement.",
+    "heading": "Politique de confidentialité",
+    "summary": "L'extension ShotBrush ne collecte aucune donnée : vos captures restent dans votre navigateur. Ce site n'a ni cookie ni statistiques.",
+    "sections": [
+      {
+        "title": "Le responsable de vos données",
+        "content": [
+          "Martial Escudero, l'auteur de ShotBrush, est responsable du traitement des données décrites sur cette page, au sens du règlement général sur la protection des données de l'Union européenne (RGPD)."
+        ]
+      },
+      {
+        "title": "Ce que l'extension lit",
+        "content": [
+          "ShotBrush lit une page seulement quand vous le demandez, par un clic ou un raccourci clavier. Elle en fait une image, puis ouvre cette image dans son éditeur. Elle lit aussi les images que vous choisissez ou collez.",
+          "Tout se passe dans votre navigateur. L'extension n'envoie aucune requête : rien ne part vers l'auteur de ShotBrush ni vers un tiers."
+        ]
+      },
+      {
+        "title": "Ce que l'extension garde",
+        "content": [
+          "ShotBrush garde vos réglages : langue, thème, format et qualité d'export. Ils sont enregistrés dans votre navigateur, qui peut les synchroniser entre vos appareils si vous y êtes connecté. Pour les effacer, désinstallez l'extension.",
+          "Les captures ne sont jamais enregistrées : elles disparaissent quand vous fermez l'éditeur, sauf si vous les téléchargez."
+        ]
+      },
+      {
+        "title": "Les accès de l'extension",
+        "content": [
+          "ShotBrush n'a pas accès à tous les sites. Le navigateur lui ouvre seulement l'onglet affiché, au moment où vous l'utilisez.",
+          "Dans Chrome et Edge, le bouton « Coller une image » demande l'accès au presse-papier la première fois."
+        ]
+      },
+      {
+        "title": "Ce site",
+        "content": [
+          "Ce site ne dépose aucun cookie et ne compte pas ses visites. Si vous choisissez une langue dans le menu, ce choix est gardé dans votre navigateur, et n'est jamais envoyé.",
+          "Les liens de Panoplie vers ce site portent une étiquette fixe, qui indique seulement d'où vient la visite. Ce site ne l'enregistre pas et la retire de l'adresse."
+        ]
+      },
+      {
+        "title": "Qui reçoit des données",
+        "content": [
+          "Le site est hébergé par GitHub Pages, aux États-Unis. GitHub enregistre l'adresse IP des visiteurs pour assurer la sécurité de son service. Ce transfert est couvert par le cadre de protection des données UE-États-Unis, auquel GitHub adhère.",
+          "Si vous nous écrivez, votre message et votre adresse servent seulement à vous répondre. Ils sont effacés au plus tard trois ans après le dernier échange."
+        ],
+        "links": [
+          {
+            "text": "Lire la politique de confidentialité de GitHub (en anglais)",
+            "to": "githubPrivacy"
+          }
+        ]
+      },
+      {
+        "title": "Vos droits",
+        "content": [
+          "Vous pouvez demander à accéder à vos données, à les corriger, à les effacer, à en limiter l'usage, ou vous y opposer. Écrivez-nous : vous aurez une réponse sous un mois.",
+          "Vous pouvez aussi déposer une réclamation auprès de la CNIL, ou de l'autorité de votre pays."
+        ],
+        "links": [
+          {
+            "text": "Écrire à contact@panoplie.app",
+            "to": "email"
+          },
+          {
+            "text": "Déposer une réclamation auprès de la CNIL",
+            "to": "cnil"
+          },
+          {
+            "text": "Trouver l'autorité de votre pays (en anglais)",
+            "to": "authorities"
+          }
+        ]
+      }
+    ]
+  },
+  "legal": {
+    "title": "Mentions légales - ShotBrush",
+    "description": "Éditeur, hébergeur et licence du site shotbrush.panoplie.app et de l'extension de navigateur ShotBrush.",
+    "heading": "Mentions légales",
+    "summary": "Qui publie et héberge shotbrush.panoplie.app.",
+    "sections": [
+      {
+        "title": "Éditeur",
+        "content": [
+          "Le site est édité par Martial Escudero, également directeur de la publication. ShotBrush est un projet personnel et gratuit, conçu et développé par la même personne."
+        ],
+        "links": [
+          {
+            "text": "Écrire à contact@panoplie.app",
+            "to": "email"
+          },
+          {
+            "text": "Visiter le site de Martial Escudero",
+            "to": "author"
+          }
+        ]
+      },
+      {
+        "title": "Hébergeur",
+        "content": [
+          "GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis."
+        ]
+      },
+      {
+        "title": "Licence open source",
+        "content": [
+          "ShotBrush et ce site sont des logiciels libres, sous licence Mozilla Public License 2.0. Tout le monde peut lire, utiliser, modifier et partager leur code, à condition de garder la même licence pour les fichiers modifiés."
+        ],
+        "links": [
+          {
+            "text": "Lire la licence Mozilla Public License 2.0",
+            "to": "license"
+          },
+          {
+            "text": "Voir le code source sur GitHub",
+            "to": "source"
+          }
+        ]
+      },
+      {
+        "title": "Données personnelles",
+        "content": [
+          "La politique de confidentialité explique quelles données sont traitées, pourquoi, et quels sont vos droits."
+        ],
+        "links": [
+          {
+            "text": "Lire la politique de confidentialité",
+            "to": "privacy"
+          }
+        ]
+      },
+      {
+        "title": "Marques",
+        "content": [
+          "Chrome, Firefox et Edge sont des marques de leurs propriétaires, qui n'ont aucun lien avec ShotBrush."
+        ]
+      }
+    ]
+  },
+  "releases": {
+    "title": "Nouveautés - ShotBrush",
+    "description": "Les versions de l'extension de navigateur ShotBrush et ce que chacune change, de la plus récente à la première.",
+    "heading": "Nouveautés",
+    "summary": "Ce qui change dans ShotBrush, version par version.",
+    "contents": "Versions",
+    "sections": [
+      {
+        "id": "v0.1.0",
+        "title": "Version 0.1.0",
+        "content": [
+          "En préparation : cette version n'est pas encore sur les stores.",
+          [
+            "Capture de la page visible, d'une zone ou de la page entière, avec un délai au choix.",
+            "Éditeur : rogner, flèche, formes, dessin libre, surligneur, texte, pastilles numérotées, loupe, flou et marge colorée.",
+            "Export en PNG, JPEG, WebP ou PDF, ou copie de l'image.",
+            "En français, anglais, espagnol et allemand."
+          ]
+        ]
+      }
+    ]
+  }
+}

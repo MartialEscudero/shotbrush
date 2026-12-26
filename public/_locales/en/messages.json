@@ -1,0 +1,20 @@
+{
+  "language": {
+    "message": "en"
+  },
+  "extName": {
+    "message": "ShotBrush - Full Page Screenshot & Image Editor"
+  },
+  "extDescription": {
+    "message": "Capture a full page, an area or the visible page, then crop, annotate or blur the image. Private and open source, by Panoplie."
+  },
+  "commandVisible": {
+    "message": "Capture the visible page"
+  },
+  "commandZone": {
+    "message": "Capture an area"
+  },
+  "commandPage": {
+    "message": "Capture the full page"
+  }
+}
