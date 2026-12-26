@@ -1,0 +1,48 @@
+ShotBrush captura una página web y abre la imagen en un editor. Captura la página entera, aunque sea larga, señala lo importante, oculta lo privado y exporta. Todo se queda en tu navegador.
+
+CAPTURAR
+
+- Página entera: de arriba abajo, en una sola imagen
+- Página visible: lo que se ve en la pantalla
+- Zona precisa: haz clic en un bloque de la página o dibuja un marco
+- Con un retardo si lo necesitas, para abrir un menú antes de la captura
+
+EDITAR
+
+- Flechas, rectángulos, elipses, dibujo libre y resaltador
+- Textos y pasos numerados, para explicar qué hacer
+- Desenfoque, para ocultar un nombre, una dirección o una cara
+- Lupa, para ampliar un detalle
+- Recorte, libre o con proporciones fijas
+- Margen de color y sombra alrededor de la imagen
+- Deshacer y rehacer en cualquier momento
+
+También puedes abrir, soltar o pegar una imagen tuya.
+
+EXPORTAR
+
+- PNG, JPEG, WebP o PDF
+- En tamaño real o reducido
+- O copiada, lista para pegar en un correo o un documento
+- Sin marca de agua
+
+RÁPIDA DE USAR
+
+- Haz clic en el icono o pulsa Alt+Mayús+S: aparece un pequeño menú en la parte inferior de la página
+- Añade tu propio atajo para cada tipo de captura
+- Pensada para el teclado y los lectores de pantalla
+- En modo claro u oscuro
+- En español, inglés, francés y alemán
+
+TUS CAPTURAS SON TUYAS
+
+- Sin cuenta, sin analíticas, sin rastreo, sin publicidad
+- Ninguna imagen se envía ni se guarda en línea: ShotBrush no hace ninguna petición de red
+- Una página solo se lee cuando pides una captura
+- Al cerrar el editor se borra la captura, salvo que la hayas descargado
+
+GRATUITA Y DE CÓDIGO ABIERTO
+
+ShotBrush está creada por el autor de Panoplie, la caja de herramientas para la web. Se publica bajo la licencia Mozilla Public License 2.0. Para leer el código, informar de un problema o proponer una idea: https://github.com/MartialEscudero/shotbrush
+
+Conviene saberlo: los navegadores no permiten que las extensiones capturen sus propias páginas ni su tienda. En una página muy larga, la captura se detiene después de 40 pantallas y el editor te avisa.

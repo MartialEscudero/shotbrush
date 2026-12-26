@@ -1,0 +1,48 @@
+ShotBrush capture une page web et ouvre l'image dans un éditeur. Prenez la page entière, même longue, montrez l'essentiel, cachez ce qui est privé, puis exportez. Tout reste dans votre navigateur.
+
+CAPTURER
+
+- Page entière : de haut en bas, en une seule image
+- Page visible : ce qui est affiché à l'écran
+- Zone précise : cliquez un bloc de la page ou tracez un cadre
+- Avec un délai si besoin, pour ouvrir un menu avant la capture
+
+RETOUCHER
+
+- Flèches, rectangles, ellipses, dessin libre et surligneur
+- Textes et pastilles numérotées, pour expliquer les étapes
+- Flou, pour cacher un nom, une adresse ou un visage
+- Loupe, pour agrandir un détail
+- Rognage, libre ou avec des proportions fixes
+- Marge colorée et ombre autour de l'image
+- Annuler et rétablir à tout moment
+
+Vous pouvez aussi ouvrir, déposer ou coller une image à vous.
+
+EXPORTER
+
+- PNG, JPEG, WebP ou PDF
+- En taille réelle ou réduite
+- Ou copiée, prête à coller dans un e-mail ou un document
+- Sans filigrane
+
+RAPIDE À UTILISER
+
+- Cliquez sur l'icône ou faites Alt+Maj+S : un petit menu s'affiche en bas de la page
+- Ajoutez votre propre raccourci pour chaque type de capture
+- Pensée pour le clavier et les lecteurs d'écran
+- En mode clair ou sombre
+- En français, anglais, espagnol et allemand
+
+VOS CAPTURES RESTENT À VOUS
+
+- Pas de compte, pas de mesure d'audience, pas de pistage, pas de publicité
+- Aucune image n'est envoyée ni stockée en ligne : ShotBrush ne fait aucune requête réseau
+- Une page n'est lue que lorsque vous demandez une capture
+- Fermer l'éditeur efface la capture, sauf si vous l'avez téléchargée
+
+GRATUITE ET OPEN SOURCE
+
+ShotBrush est créée par l'auteur de Panoplie, la boîte à outils du web. Elle est publiée sous licence Mozilla Public License 2.0. Pour lire le code, signaler un problème ou proposer une idée : https://github.com/MartialEscudero/shotbrush
+
+Bon à savoir : les navigateurs empêchent les extensions de capturer leurs propres pages et leur store. Sur une page très longue, la capture s'arrête après 40 écrans et l'éditeur vous le signale.

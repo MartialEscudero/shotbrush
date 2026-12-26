@@ -1,0 +1,48 @@
+ShotBrush captures a web page and opens the image in an editor. Take the full page, even a long one, mark what matters, hide what is private, then export. Everything stays in your browser.
+
+CAPTURE
+
+- Full page: from top to bottom, in one image
+- Visible page: what is on your screen
+- Precise area: click a block of the page or draw a frame
+- With a delay if you need one, to open a menu before the capture
+
+EDIT
+
+- Arrows, rectangles, ellipses, freehand and highlighter
+- Texts and numbered steps, to explain what to do
+- Blur, to hide a name, an address or a face
+- Magnifier, to enlarge a detail
+- Crop, freely or with fixed proportions
+- Colored margin and shadow around the image
+- Undo and redo at any time
+
+You can also open, drop or paste an image of your own.
+
+EXPORT
+
+- PNG, JPEG, WebP or PDF
+- In full size or smaller
+- Or copied, ready to paste in an email or a document
+- No watermark
+
+QUICK TO USE
+
+- Click the icon or press Alt+Shift+S: a small menu shows at the bottom of the page
+- Add your own shortcut for each type of capture
+- Made for the keyboard and for screen readers
+- In light or dark mode
+- In English, French, Spanish and German
+
+YOUR SCREENSHOTS STAY YOURS
+
+- No account, no analytics, no tracking, no ads
+- No image is sent or stored online: ShotBrush makes no network request
+- A page is only read when you ask for a capture
+- Closing the editor erases the screenshot, unless you have downloaded it
+
+FREE AND OPEN SOURCE
+
+ShotBrush is made by the author of Panoplie, the toolbox for the web. It is released under the Mozilla Public License 2.0. Read the code, report a problem or suggest an idea: https://github.com/MartialEscudero/shotbrush
+
+Good to know: browsers do not let extensions capture their own pages or their store. On a very long page, the capture stops after 40 screens and the editor tells you.

@@ -35,7 +35,7 @@ npm run build          # Chrome production build
 npm run build:edge
 npm run build:firefox
 npm run zip            # store packages
-npm run screenshots    # captures and share images of the website, with Google Chrome
+npm run screenshots    # images of the store listings and of the website, with Google Chrome
 npm run typecheck
 npm run lint
 npm run lint:css
@@ -55,7 +55,8 @@ The website has its own commands, to run in `website/`: `npm install`, `npm run 
 - `utils/app.ts`: what the extension gives to the engine: its language, its colors and the buttons it adds to the menu.
 - `locales/`: the texts of ShotBrush itself. `public/_locales/`: the name, the description and the shortcuts shown by the browser and the stores.
 - `website/`: the site shotbrush.panoplie.app, built with [Astro](https://astro.build) in four languages, with its own `package.json`. Its texts are in `website/src/i18n/`, its store links in `website/src/config.ts`. A change to what the extension reads or keeps must also reach its privacy policy, in every language.
-- `scripts/site-screenshots/`: makes the captures and the share images of the website again, with the real extension on a made-up page.
+- `store/`: the texts and the screenshots of the store listings, one per language, and the answers to the store forms, permission by permission.
+- `scripts/site-screenshots/`: makes the images of `store/screenshots/` and of the website again, with the real extension on a made-up page. Its texts are in `page.mjs`.
 - `brand/`: the logo and its rules, in `brand/README.md`.
 - `docs/RELEASE.md`: how a version is released.
 

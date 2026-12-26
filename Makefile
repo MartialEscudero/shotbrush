@@ -53,7 +53,7 @@ format: ## Format every file
 zip: ## Create the store packages, in .output
 	npm run zip
 
-screenshots: ## Make the captures and the share images of the website again
+screenshots: ## Make the images of the store listings and of the website again
 	npm run screenshots
 
 audit: ## Look for known vulnerabilities in the dependencies

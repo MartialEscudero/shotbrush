@@ -2,6 +2,13 @@ export const pageUrl = 'https://cimes.example/';
 
 export const texts = {
   en: {
+    titles: [
+      'Capture the full page, then edit the image',
+      'The full page, the visible part or one area',
+      'Blur what must stay private',
+      'Export as PNG, JPEG, WebP or PDF',
+      'In dark mode too',
+    ],
     nav: ['Trails', 'Huts', 'Contact'],
     heading: 'Find your next mountain hike',
     intro: 'Detailed trails, open huts, elevation and weather, all in one place.',
@@ -17,6 +24,13 @@ export const texts = {
     note: 'Make it bigger',
   },
   fr: {
+    titles: [
+      "Capturez toute la page, puis retouchez l'image",
+      'La page entière, la partie visible ou une zone',
+      'Floutez ce qui doit rester privé',
+      'Exportez en PNG, JPEG, WebP ou PDF',
+      'Aussi en mode sombre',
+    ],
     nav: ['Itinéraires', 'Refuges', 'Contact'],
     heading: 'Trouvez votre prochaine randonnée',
     intro: 'Itinéraires détaillés, refuges ouverts, dénivelé et météo, au même endroit.',
@@ -32,6 +46,13 @@ export const texts = {
     note: 'À agrandir',
   },
   es: {
+    titles: [
+      'Captura la página entera y edita la imagen',
+      'La página entera, la parte visible o una zona',
+      'Desenfoca lo que debe seguir siendo privado',
+      'Exporta en PNG, JPEG, WebP o PDF',
+      'También en modo oscuro',
+    ],
     nav: ['Senderos', 'Refugios', 'Contacto'],
     heading: 'Encuentra tu próxima ruta de montaña',
     intro: 'Senderos detallados, refugios abiertos, desnivel y tiempo, en un mismo sitio.',
@@ -47,6 +68,13 @@ export const texts = {
     note: 'Más grande',
   },
   de: {
+    titles: [
+      'Ganze Seite aufnehmen, dann das Bild bearbeiten',
+      'Ganze Seite, sichtbarer Teil oder ein Bereich',
+      'Unkenntlich machen, was privat bleiben soll',
+      'Als PNG, JPEG, WebP oder PDF exportieren',
+      'Auch im dunklen Modus',
+    ],
     nav: ['Routen', 'Hütten', 'Kontakt'],
     heading: 'Finde deine nächste Bergwanderung',
     intro: 'Genaue Routen, offene Hütten, Höhenmeter und Wetter an einem Ort.',

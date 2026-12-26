@@ -6,7 +6,7 @@ export default defineConfig({
   zip: {
     // Mozilla rebuilds the extension from this archive: it needs the Node version, not the personal files.
     includeSources: ['**/*', '.nvmrc'],
-    excludeSources: ['CLAUDE.md', 'scripts/site-screenshots/**', 'website/**'],
+    excludeSources: ['CLAUDE.md', 'scripts/site-screenshots/**', 'store/**', 'website/**'],
   },
   manifest: ({ browser, manifestVersion }) => ({
     name: '__MSG_extName__',

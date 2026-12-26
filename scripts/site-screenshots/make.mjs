@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { setTimeout as wait } from 'node:timers/promises';
 import { Chrome, Tab } from './chrome.mjs';
 import { pageUrl, samplePage, texts } from './page.mjs';
+import { slide, windowSize } from './slide.mjs';
 
 const root = new URL('../../', import.meta.url);
 const font = await readFile(new URL('assets/fonts/figtree.woff2', root));
@@ -169,6 +170,64 @@ async function share(chrome, extensionId, folder, language) {
   await writeFile(new URL(`website/public/og/${language}.png`, root), await canvas.screenshot());
 }
 
+// The same screen in the shape of the window of a store image.
+async function storeShot(tab, height, prepare = () => undefined) {
+  await tab.resize(windowSize.width, height);
+  await tab.settle();
+  await prepare();
+  await tab.settle();
+  const shot = await tab.screenshot();
+  await tab.resize(size.width, size.height);
+  await tab.settle();
+  return shot;
+}
+
+async function chooseTool(editor, tool) {
+  await editor.run((value) => {
+    document.querySelector(`[name=editor-tool][value=${value}]`).click();
+    document.activeElement.blur();
+  }, tool);
+  await editor.settle();
+}
+
+async function showBlur(editor) {
+  await chooseTool(editor, 'blur');
+  await editor.run(() => document.querySelectorAll('.editor__zoom-choice')[1].click());
+  await editor.settle();
+  // One step under the full size, for the whole width of the page.
+  await editor.run(() => document.querySelector('.editor__zoom').previousElementSibling.click());
+  await editor.settle();
+  await editor.run(() => document.querySelector('.editor__frame').scrollTo(0, 5000));
+}
+
+async function setTheme(settings, editor, theme) {
+  await settings.run((value) => globalThis.chrome.storage.sync.set({ theme: value }), theme);
+  await editor.waitFor(`html[data-theme=${theme}]`);
+}
+
+async function drawSlides(chrome, language, slides) {
+  const folder = new URL(`store/screenshots/${language}/`, root);
+  await mkdir(folder, { recursive: true });
+  const { menu } = JSON.parse(await readFile(new URL(`locales/${language}.json`, root), 'utf8'));
+  const canvas = await chrome.open();
+  await canvas.resize(1280, 800, 1);
+  for (const [index, { name, tone, shot }] of slides.entries()) {
+    const title = texts[language].titles[index];
+    await canvas.run(
+      async (html) => {
+        document.open();
+        document.write(html);
+        document.close();
+        await document.fonts.ready;
+        await Promise.all([...document.images].map((image) => image.decode()));
+      },
+      slide({ title, maker: menu.credit, tone, shot }),
+    );
+    await wait(200);
+    await writeFile(new URL(`${index + 1}-${name}.png`, folder), await canvas.screenshot());
+  }
+}
+
 async function make(language) {
   const profile = await mkdtemp(join(tmpdir(), 'shotbrush-images-'));
   const folder = new URL(`website/public/images/${language}/`, root);
@@ -189,6 +248,7 @@ async function make(language) {
     await page.activate();
     await openMenu(chrome, extensionId);
     await save(page, folder, 'menu', { x: 62, y: 40 });
+    const menu = await storeShot(page, windowSize.height);
     const boxes = {
       photo: await boxOf(page, '.photo'),
       button: await boxOf(page, '.button'),
@@ -202,18 +262,30 @@ async function make(language) {
     const editor = await capturedImage(chrome);
     await annotate(editor, boxes, texts[language].note);
     await save(editor, folder, 'editor', { x: 0, y: 0 });
-
-    await editor.run(() => {
-      document.querySelector('[name=editor-tool][value=backdrop]').click();
-    });
+    const annotated = await storeShot(editor, 800);
+    await setTheme(settings, editor, 'dark');
+    const dark = await storeShot(editor, 800);
+    await setTheme(settings, editor, 'light');
+    const blurred = await storeShot(editor, windowSize.height, () => showBlur(editor));
+    await editor.run(() => document.querySelector('.editor__zoom-choice').click());
     await editor.settle();
+
+    await chooseTool(editor, 'backdrop');
     await editor.run(() => document.querySelectorAll('[name=backdrop-margin]')[2].click());
     await editor.settle();
     await editor.run(() => document.querySelector('.export-actions__toggle').click());
     await editor.settle();
     await editor.run(() => document.activeElement.blur());
     await save(editor, folder, 'export', { x: 560, y: 0 });
+    const exported = await storeShot(editor, 800);
     await share(chrome, extensionId, folder, language);
+    await drawSlides(chrome, language, [
+      { name: 'editor', tone: 'paper', shot: annotated },
+      { name: 'capture', tone: 'green', shot: menu },
+      { name: 'blur', tone: 'wood', shot: blurred },
+      { name: 'export', tone: 'blue', shot: exported },
+      { name: 'dark', tone: 'ink', shot: dark },
+    ]);
   } finally {
     await chrome.close();
     await rm(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });

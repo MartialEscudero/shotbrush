@@ -1,0 +1,48 @@
+ShotBrush nimmt eine Webseite auf und öffnet das Bild in einem Editor. Nimm die ganze Seite auf, auch eine lange, markiere das Wichtige, verdecke Privates und exportiere das Bild. Alles bleibt in deinem Browser.
+
+AUFNEHMEN
+
+- Ganze Seite: von oben bis unten, in einem einzigen Bild
+- Sichtbare Seite: das, was auf dem Bildschirm zu sehen ist
+- Genauer Bereich: einen Block der Seite anklicken oder einen Rahmen ziehen
+- Bei Bedarf mit Verzögerung, um vor der Aufnahme ein Menü zu öffnen
+
+BEARBEITEN
+
+- Pfeile, Rechtecke, Ellipsen, Freihandzeichnen und Textmarker
+- Texte und nummerierte Schritte, um etwas zu erklären
+- Unschärfe, um einen Namen, eine Adresse oder ein Gesicht zu verdecken
+- Lupe, um ein Detail zu vergrößern
+- Zuschneiden, frei oder mit festem Seitenverhältnis
+- Farbiger Rand und Schatten um das Bild
+- Jederzeit rückgängig machen und wiederherstellen
+
+Du kannst auch ein eigenes Bild öffnen, ablegen oder einfügen.
+
+EXPORTIEREN
+
+- PNG, JPEG, WebP oder PDF
+- In voller Größe oder verkleinert
+- Oder kopiert, bereit zum Einfügen in eine E-Mail oder ein Dokument
+- Ohne Wasserzeichen
+
+SCHNELL ZU BEDIENEN
+
+- Klicke auf das Symbol oder drücke Alt+Umschalt+S: Unten auf der Seite erscheint ein kleines Menü
+- Lege für jede Art der Aufnahme eine eigene Tastenkombination fest
+- Für Tastatur und Screenreader gemacht
+- Im hellen oder dunklen Modus
+- Auf Deutsch, Englisch, Französisch und Spanisch
+
+DEINE SCREENSHOTS GEHÖREN DIR
+
+- Kein Konto, keine Statistik, kein Tracking, keine Werbung
+- Kein Bild wird gesendet oder online gespeichert: ShotBrush stellt keine Netzwerkanfragen
+- Eine Seite wird nur gelesen, wenn du eine Aufnahme startest
+- Beim Schließen des Editors wird der Screenshot gelöscht, außer du hast ihn heruntergeladen
+
+KOSTENLOS UND OPEN SOURCE
+
+ShotBrush stammt vom Autor von Panoplie, dem Werkzeugkasten für das Web. Die Erweiterung steht unter der Mozilla Public License 2.0. Code lesen, ein Problem melden oder eine Idee vorschlagen: https://github.com/MartialEscudero/shotbrush
+
+Gut zu wissen: Browser erlauben es Erweiterungen nicht, ihre eigenen Seiten oder ihren Store aufzunehmen. Bei einer sehr langen Seite endet die Aufnahme nach 40 Bildschirmen, und der Editor weist darauf hin.
