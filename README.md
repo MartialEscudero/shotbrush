@@ -19,13 +19,13 @@ Click the icon or press Alt+Shift+S, choose what to capture, then edit the image
 
 **ShotBrush is free and open source, and your help is welcome.** Fix a translation, improve the editor or suggest an idea: see [how to contribute](#contributing).
 
-ShotBrush works in Chrome, Edge and Firefox. It is not in the stores yet: see [how to install it](#installing).
+ShotBrush works in Chrome, Edge and Firefox: see [how to install it](#installing).
 
 ## Features
 
 - **Capture**: the visible page, an area or the full page, with an optional countdown.
 - **Annotate**: arrow, rectangle, ellipse, freehand, highlighter, text, numbered steps, magnifier and blur.
-- **Frame**: crop the image, or add a colored margin around it.
+- **Frame**: crop the image, or add a colored margin and a shadow around it.
 - **Export**: PNG, JPEG, WebP or PDF, in full size or smaller, or copy the image.
 - **Your own images**: open, drop or paste an image to edit it.
 
@@ -46,6 +46,15 @@ ShotBrush has a light and a dark mode, in English, French, Spanish and German.
 
 ## Installing
 
+ShotBrush is on its way to the browser stores. [shotbrush.panoplie.app](https://shotbrush.panoplie.app) links to each of them as soon as it is available there.
+
+You can also do without the stores. Download the package of your browser from the [releases](https://github.com/MartialEscudero/shotbrush/releases), then:
+
+- **Chrome or Edge**: unzip it, open `chrome://extensions` or `edge://extensions`, turn on Developer mode, choose "Load unpacked" and pick the unzipped folder. Repeat this for each new version.
+- **Firefox**: open `about:debugging#/runtime/this-firefox`, choose "Load Temporary Add-on" and pick the package. Firefox removes it when it closes.
+
+### From the source code
+
 You need [Node.js](https://nodejs.org), in the version given by `.nvmrc`. From a copy of this repository:
 
 ```bash
@@ -55,10 +64,7 @@ npm run build:edge       # Edge
 npm run build:firefox    # Firefox
 ```
 
-Then:
-
-- **Chrome or Edge**: open `chrome://extensions` or `edge://extensions`, turn on Developer mode, choose "Load unpacked" and pick `.output/chrome-mv3` or `.output/edge-mv3`.
-- **Firefox**: open `about:debugging#/runtime/this-firefox`, choose "Load Temporary Add-on" and pick the `manifest.json` of `.output/firefox-mv2`. Firefox removes it when it closes.
+Then load `.output/chrome-mv3`, `.output/edge-mv3` or, in Firefox, the `manifest.json` of `.output/firefox-mv2`, in the same way.
 
 ## Contributing
 
