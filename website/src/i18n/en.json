@@ -249,16 +249,22 @@
     "contents": "Versions",
     "sections": [
       {
-        "id": "v0.1.0",
-        "title": "Version 0.1.0",
+        "id": "v1.0.0",
+        "title": "Version 1.0.0",
         "content": [
-          "In preparation: this version is not in the stores yet.",
+          "First version, released in December 2026. The stores offer it as soon as they have approved it.",
           [
             "Capture of the visible page, an area or the full page, with an optional delay.",
             "Editor: crop, arrow, shapes, freehand, highlighter, text, numbered steps, magnifier, blur and colored margin.",
             "Export as PNG, JPEG, WebP or PDF, or copy of the image.",
             "In English, French, Spanish and German."
           ]
+        ],
+        "links": [
+          {
+            "text": "See version 1.0.0 on GitHub",
+            "to": "v1.0.0"
+          }
         ]
       }
     ]

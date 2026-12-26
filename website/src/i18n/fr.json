@@ -249,16 +249,22 @@
     "contents": "Versions",
     "sections": [
       {
-        "id": "v0.1.0",
-        "title": "Version 0.1.0",
+        "id": "v1.0.0",
+        "title": "Version 1.0.0",
         "content": [
-          "En préparation : cette version n'est pas encore sur les stores.",
+          "Première version, publiée en décembre 2026. Les stores la proposent dès qu'ils l'ont validée.",
           [
             "Capture de la page visible, d'une zone ou de la page entière, avec un délai au choix.",
             "Éditeur : rogner, flèche, formes, dessin libre, surligneur, texte, pastilles numérotées, loupe, flou et marge colorée.",
             "Export en PNG, JPEG, WebP ou PDF, ou copie de l'image.",
             "En français, anglais, espagnol et allemand."
           ]
+        ],
+        "links": [
+          {
+            "text": "Voir la version 1.0.0 sur GitHub",
+            "to": "v1.0.0"
+          }
         ]
       }
     ]

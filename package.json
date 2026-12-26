@@ -1,7 +1,7 @@
 {
   "name": "shotbrush",
   "description": "Full page screenshots and an image editor, in one browser extension.",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "license": "MPL-2.0",
   "private": true,
   "type": "module",

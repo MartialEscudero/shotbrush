@@ -13,6 +13,7 @@ export const textLinks: Record<string, string> = {
   author: `${authorUrl}?utm_source=shotbrush&utm_medium=website&utm_campaign=legal`,
   license: licenseUrl,
   source: repositoryUrl,
+  'v1.0.0': `${repositoryUrl}/releases/tag/v1.0.0`,
   githubPrivacy:
     'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement',
   cnil: 'https://www.cnil.fr/fr/plaintes',

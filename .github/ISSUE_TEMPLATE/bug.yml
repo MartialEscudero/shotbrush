@@ -61,7 +61,7 @@ body:
     attributes:
       label: ShotBrush version
       description: At the bottom of the settings of ShotBrush.
-      placeholder: 0.1.0
+      placeholder: 1.0.0
     validations:
       required: true
   - type: input

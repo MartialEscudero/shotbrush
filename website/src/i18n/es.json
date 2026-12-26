@@ -249,16 +249,22 @@
     "contents": "Versiones",
     "sections": [
       {
-        "id": "v0.1.0",
-        "title": "Versión 0.1.0",
+        "id": "v1.0.0",
+        "title": "Versión 1.0.0",
         "content": [
-          "En preparación: esta versión aún no está en las tiendas.",
+          "Primera versión, publicada en diciembre de 2026. Las tiendas la ofrecen en cuanto la aprueban.",
           [
             "Captura de la página visible, de una zona o de la página entera, con un retardo opcional.",
             "Editor: recortar, flecha, formas, dibujo libre, resaltador, texto, pasos numerados, lupa, desenfoque y margen de color.",
             "Exportación en PNG, JPEG, WebP o PDF, o copia de la imagen.",
             "En español, francés, inglés y alemán."
           ]
+        ],
+        "links": [
+          {
+            "text": "Ver la versión 1.0.0 en GitHub",
+            "to": "v1.0.0"
+          }
         ]
       }
     ]
