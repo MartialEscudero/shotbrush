@@ -31,7 +31,12 @@ export interface Store {
 export const stores: Store[] = [
   { name: 'Chrome', logo: '/logos/chrome.svg', url: null },
   { name: 'Firefox', logo: '/logos/firefox.svg', url: null },
-  { name: 'Edge', logo: '/logos/edge.svg', url: null },
+  {
+    name: 'Edge',
+    logo: '/logos/edge.svg',
+    url: 'https://microsoftedge.microsoft.com/addons/detail/aiidgiiandlajdjfbbeopfidohkkapoa',
+    reviewUrl: 'https://microsoftedge.microsoft.com/addons/detail/aiidgiiandlajdjfbbeopfidohkkapoa',
+  },
 ];
 
 export const analytics = {

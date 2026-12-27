@@ -46,7 +46,7 @@ ShotBrush has a light and a dark mode, in English, French, Spanish and German.
 
 ## Installing
 
-ShotBrush is on its way to the browser stores. [shotbrush.panoplie.app](https://shotbrush.panoplie.app) links to each of them as soon as it is available there.
+[shotbrush.panoplie.app](https://shotbrush.panoplie.app) links to ShotBrush on each browser store where it is available. A store keeps it up to date for you.
 
 You can also do without the stores. Download the package of your browser from the [releases](https://github.com/MartialEscudero/shotbrush/releases), then:
 
