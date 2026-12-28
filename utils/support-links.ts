@@ -1,6 +1,6 @@
 // A store without an address (null) has its rating button disabled.
 const storeReviewUrls: Record<string, string | null> = {
-  chrome: null,
+  chrome: 'https://chromewebstore.google.com/detail/cfhafpmgaiegpkonmmfhkecmkogficip/reviews',
   edge: 'https://microsoftedge.microsoft.com/addons/detail/aiidgiiandlajdjfbbeopfidohkkapoa',
   firefox: null,
 };
