@@ -10,7 +10,7 @@ ShotBrush is a browser extension that captures a page (visible part, area or ful
 - License: [Mozilla Public License 2.0](LICENSE).
 - Languages: the interface is available in French, English, Spanish and German.
 - The website, [shotbrush.panoplie.app](https://shotbrush.panoplie.app), lives in `website/`: a landing page, the list of the versions, the privacy policy and the legal notice.
-- Status: in the Chrome and Edge stores, on its way to the Firefox one. A store without an address in `utils/support-links.ts` has its rating button disabled. The version in `package.json` is the reference. Only the maintainer raises it.
+- Status: in the Chrome, Edge and Firefox stores. A store without an address in `utils/support-links.ts` has its rating button disabled. The version in `package.json` is the reference. Only the maintainer raises it.
 
 ## Three repositories
 

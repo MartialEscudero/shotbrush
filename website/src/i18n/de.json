@@ -247,6 +247,27 @@
     "contents": "Versionen",
     "sections": [
       {
+        "id": "v1.0.1",
+        "title": "Version 1.0.1",
+        "content": [
+          "Veröffentlicht im Januar 2027. Die Stores bieten sie an, sobald sie sie freigegeben haben.",
+          [
+            "Der Editor zeigt die Version von ShotBrush Core, der mit Panoplie geteilten Engine.",
+            "„Eine Bewertung schreiben“ öffnet jetzt den Store deines Browsers."
+          ]
+        ],
+        "links": [
+          {
+            "text": "Version 1.0.1 auf GitHub ansehen",
+            "to": "v1.0.1"
+          },
+          {
+            "text": "ShotBrush Core auf GitHub ansehen",
+            "to": "core"
+          }
+        ]
+      },
+      {
         "id": "v1.0.0",
         "title": "Version 1.0.0",
         "content": [

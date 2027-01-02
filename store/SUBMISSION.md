@@ -111,7 +111,7 @@ Asked at every submission. Answer "Yes" to the question about the info for teste
 > 2. npm ci
 > 3. npm run build:firefox
 >
-> The result is in .output/firefox-mv2 and matches the submitted package. The dependencies come from npm, with their versions fixed in package-lock.json. One comes from GitHub: shotbrush-core, our own open source engine for the capture and the image editor, shared with our Panoplie extension. package-lock.json fixes its version and its checksum. Its readable source code is at <https://github.com/MartialEscudero/shotbrush-core/tree/v0.1.0>.
+> The result is in .output/firefox-mv2 and matches the submitted package. The dependencies come from npm, with their versions fixed in package-lock.json. One comes from GitHub: shotbrush-core, our own open source engine for the capture and the image editor, shared with our Panoplie extension. package-lock.json fixes its version and its checksum. Its readable source code is at <https://github.com/MartialEscudero/shotbrush-core/tree/v0.1.1>.
 >
 > No account is needed to test. Open any public web page, click the ShotBrush icon or press Alt+Shift+S, then choose "Full page". The editor opens in a new tab.
 >

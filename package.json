@@ -1,7 +1,7 @@
 {
   "name": "shotbrush",
   "description": "Full page screenshots and an image editor, in one browser extension.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MPL-2.0",
   "private": true,
   "type": "module",
@@ -32,7 +32,7 @@
     "pdfmake": "^0.3.16",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "shotbrush-core": "https://github.com/MartialEscudero/shotbrush-core/archive/refs/tags/v0.1.0.tar.gz"
+    "shotbrush-core": "https://github.com/MartialEscudero/shotbrush-core/archive/refs/tags/v0.1.1.tar.gz"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

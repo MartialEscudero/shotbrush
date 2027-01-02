@@ -2,7 +2,7 @@
 const storeReviewUrls: Record<string, string | null> = {
   chrome: 'https://chromewebstore.google.com/detail/cfhafpmgaiegpkonmmfhkecmkogficip/reviews',
   edge: 'https://microsoftedge.microsoft.com/addons/detail/aiidgiiandlajdjfbbeopfidohkkapoa',
-  firefox: null,
+  firefox: 'https://addons.mozilla.org/firefox/addon/shotbrush/reviews/',
 };
 
 export const storeReviewUrl = storeReviewUrls[import.meta.env.BROWSER] ?? null;

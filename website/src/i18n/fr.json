@@ -249,6 +249,27 @@
     "contents": "Versions",
     "sections": [
       {
+        "id": "v1.0.1",
+        "title": "Version 1.0.1",
+        "content": [
+          "Publiée en janvier 2027. Les stores la proposent dès qu'ils l'ont validée.",
+          [
+            "L'éditeur indique la version de ShotBrush Core, le moteur partagé avec Panoplie.",
+            "« Laisser un avis » ouvre maintenant le store de votre navigateur."
+          ]
+        ],
+        "links": [
+          {
+            "text": "Voir la version 1.0.1 sur GitHub",
+            "to": "v1.0.1"
+          },
+          {
+            "text": "Voir ShotBrush Core sur GitHub",
+            "to": "core"
+          }
+        ]
+      },
+      {
         "id": "v1.0.0",
         "title": "Version 1.0.0",
         "content": [
